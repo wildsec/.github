@@ -4,4 +4,10 @@
 
 # wildsec
 
-Cyber security and AI security workspace — public knowledge base, plus private scripts and lab environments.
+Cyber security and AI security workspace. Most of it (knowledge base, scripts, lab environments) is private.
+
+Public projects:
+- [explainer-engine](https://github.com/wildsec/explainer-engine): code-first explainer shorts, rendered as one continuous take
+- [FloorplanDigitizer](https://github.com/wildsec/FloorplanDigitizer): old floor plans to one building model, CAD and Sweet Home 3D
+
+Videos: [wildmann.org](https://wildmann.org)
