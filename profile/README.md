@@ -4,7 +4,7 @@
 
 # wildsec
 
-Cyber security and AI security workspace. Most of it (knowledge base, scripts, lab environments) is private.
+Cyber security and AI security workspace.
 
 Public projects:
 - [explainer-engine](https://github.com/wildsec/explainer-engine): code-first explainer shorts, rendered as one continuous take
